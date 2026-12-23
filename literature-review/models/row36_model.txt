@@ -1,0 +1,11 @@
+ROW 36 - Analysis of a Retrial Queueing Model with Hysteresis using MAP Arrivals and Phase-type Services (Ozkar & Chakravarthy) [year from PDF metadata: 2017]
+
+MATHEMATICAL MODEL
+A single-server RETRIAL queue with MAP arrivals of representation (D0, D1) of order m; D = D0 + D1 governs the underlying Markov chain, with D0 nonsingular/stable so interarrival times are finite with probability one. An arriving customer finding the server idle enters service immediately; otherwise the customer enters an infinite-size ORBIT. A HYSTERESIS-type threshold policy controls when orbiting customers compete for service and when the server searches for a customer in the orbit. The state space is Omega = {(n_hat, j, a): 0 <= n_hat <= k-1, 0 <= j <= l, 1 <= a <= m} union {(n, j, a): n >= k, 1 <= j <= l, 1 <= a <= m}, where n = orbit size, j = current service phase, a = MAP phase; for n >= k the threshold policy is active and the server is always busy. Steady-state is studied with MATRIX-ANALYTIC methods (QBD process); the model reduces to known ones in special cases; illustrative numerical examples are presented.
+
+PROPERTIES
+- Linear: LINEAR QBD/matrix-analytic steady-state equations; the hysteresis threshold policy and retrial competition are state-dependent (nonlinear behavior).
+- Time: continuous
+- Markov property: Markovian (MAP + PH service, QBD)
+- State space: countably infinite orbit size x finite service/MAP phases, with regime-dependent state sets
+- Solution: exact matrix-analytic steady state + numerical examples

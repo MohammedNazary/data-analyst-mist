@@ -1,0 +1,11 @@
+ROW 35 - Valuation of stock loans using exponential phase-type Levy models (Wong & Wong, 2013)
+
+MATHEMATICAL MODEL
+Stock loans (collateral loans with stocks) valued under EXPONENTIAL PHASE-TYPE LEVY models. The log-price X_t follows a jump-diffusion with a two-sided PH jump distribution: density f_Y(y) = p_+ e^{T_+ y} t_+ I{y>=0} + (1 - p_+) a_- e^{T_- y} t_- I{y<0}. The market is incomplete; the chosen martingale measure P preserves the PH structure of the log-price (Asmussen et al.). A stock loan gives the borrower the principal q, a service charge c, and the right to repay principal with interest and regain the stock at any future time - formulated as the OPTIMAL STOPPING problem of a PERPETUAL AMERICAN OPTION with a time-varying exercise price. A transformation converts it into a perpetual American call option in a negative-interest-rate economy (where standard Wiener-Hopf techniques fail); the problem is solved with a VARIATIONAL INEQUALITY approach, yielding analytical pricing formulas for stock loans and perpetual American options, plus a numerical example.
+
+PROPERTIES
+- Linear: the PH jump structure and pricing formulas use LINEAR matrix/integral algebra; optimal stopping and the variational inequality are NONLINEAR.
+- Time: continuous
+- Markov property: Markovian jump-diffusion with PH jumps (Levy-driven)
+- State space: continuous log-price + finite PH jump phases
+- Solution: analytical pricing formulas via variational inequalities + numerical example

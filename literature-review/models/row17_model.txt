@@ -1,0 +1,11 @@
+ROW 17 - A queueing model for time-dependent rental systems with phase-type distributed rentals and substitutions of items (Reenberg Andersen, 2025)
+
+MATHEMATICAL MODEL
+A TIME-DEPENDENT continuous-time Markov chain (CTMC) for rental systems with substitutions during stockouts. Rental times follow PH distributions with time-dependent representation (beta_ca(t), Gamma_ca(t)) for customer type c renting item a at time t (absorbing CTMC generator with PH sub-generator Gamma and exit rates gamma = -Gamma 1). The state s in S(t) is a matrix of counts k_caw for each combination of item type a, customer type c and phase w. Transition rates q_ss*(t) are defined piecewise: new rentals at rate lambda_c(t) beta_caw(t); SUBSTITUTIONS at rate lambda_c(t) beta_caw(t) r_ca(B) when the preferred item is out of stock and a substitute b is available; phase transitions k_caw Gamma_caw,j(t); departures k_caw gamma_caw(t). The state space S(t) grows with the number of item types, customer types and phases (with aggregation of identical distributions for computation). A heuristic optimization algorithm minimizes inventory capacity subject to an upper stockout-probability limit; evaluated through numerical experiments and a company case.
+
+PROPERTIES
+- Linear: the CTMC transition-rate equations are LINEAR in the state probabilities; substitution/stockout logic is state-dependent and time-dependent (nonlinear behavior).
+- Time: continuous, time-dependent rates
+- Markov property: Markovian (PH rental times, time-inhomogeneous CTMC)
+- State space: time-varying, multi-dimensional (item x customer x phase counts)
+- Solution: CTMC-based occupancy evaluation + heuristic optimization + numerical/case studies

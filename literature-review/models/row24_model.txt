@@ -1,0 +1,11 @@
+ROW 24 - A semi-Markov model with holdout transshipment policy and phase-type exponential lead time (Archibald & Zhang, 2011)
+
+MATHEMATICAL MODEL
+A two-location inventory system with unidirectional transshipment from location 2 to location 1 and a HOLDOUT transshipment policy (transshipment allowed only when the inventory at the supplying location exceeds a threshold; threshold 0 = complete pooling, large threshold = no pooling). Poisson demands with rates lambda_k; unmet demand is backordered with one-off stockout cost and per-time backorder cost; transshipment is instantaneous with cost omega per item; fixed order cost c_k and holding cost h_k; finite storage capacities M_k and maximum backorders N_k ensure a FINITE state model. The model is a SEMI-MARKOV DECISION PROCESS (SMDP): replenishment lead time is the sum of a fixed number of iid exponential random variables (a phase-type/exponential lead time), so only the number of completed phases matters for the transshipment decision. Solved with the VALUE-ITERATION algorithm (dynamic programming); numerical analysis shows the PH lead time approximates a fixed lead time.
+
+PROPERTIES
+- Linear: the SMDP/value-iteration equations are LINEAR dynamic-programming recursions; the holdout threshold policy and cost structure are NONLINEAR (piecewise) decision rules.
+- Time: continuous-time semi-Markov decision process (phase-based lead times)
+- Markov property: semi-Markov (phase-type lead times; memoryless within phases)
+- State space: finite (inventory, backorders, order-phase counts)
+- Solution: exact value iteration + numerical analysis of the PH lead-time approximation

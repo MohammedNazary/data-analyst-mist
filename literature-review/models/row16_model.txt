@@ -1,0 +1,11 @@
+ROW 16 - Production lines with phase-type operation and repair times and finite buffers (Altiok, 1985)
+
+MATHEMATICAL MODEL
+A production line (two-station example) with PHASE-TYPE operation (service) and repair times and FINITE buffers. Jobs may move between service stages and repair stages, between stations, or be blocked when the next station is full. The line is modeled as a CONTINUOUS-TIME MARKOV CHAIN whose states enumerate station status, service/repair stages and buffer contents; an efficient procedure generates the transition rate matrix Q. The steady-state probability vector P satisfies Q' P = 0 plus normalization; a transition probability matrix is obtained from Q by discretization (Pi = Q Dt + I with Dt < 1/max|q_ii|). Performance measures (station utilization, output rate) are computed from P, including breakdown/repair rate effects. A closed formula gives the total number of states for the two-station case.
+
+PROPERTIES
+- Linear: LINEAR CTMC steady-state equations (Q' P = 0); blocking and stage transitions are state-dependent (nonlinear behavior).
+- Time: continuous
+- Markov property: Markovian (PH operation and repair times)
+- State space: finite (enumerated station/stage/buffer states)
+- Solution: exact numerical steady-state computation + performance measures

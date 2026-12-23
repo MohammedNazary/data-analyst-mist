@@ -1,0 +1,11 @@
+ROW 5 - Retrial queuing system with Markovian arrival flow and phase-type service time distribution (Dudina, Kim & Dudin, 2013)
+
+MATHEMATICAL MODEL
+Multi-server retrial queue (call center) with a finite number of operators and a finite buffer. Arrivals follow a MAP; service times are PH. A customer arriving when all servers are busy sees the queue length and may wait (with impatience/reneging), balk, or enter an infinite-size orbit; orbital customers retry after exponentially distributed times. The system is a multi-dimensional Markov chain with an INFINITE state space and inhomogeneous (level-dependent) behavior, classified as an asymptotically quasi-Toeplitz Markov chain (AQTMC). State-space dimension is reduced with the Ramaswami-Lucantoni method. Ergodicity conditions are derived in analytically tractable form; the stationary distribution and performance measures are computed; optimal design (capacity planning) is solved numerically.
+
+PROPERTIES
+- Linear: LINEAR Markov-chain steady-state equations after dimension reduction; retrial/impati­ence policies make rates state-dependent (nonlinear behavior).
+- Time: continuous
+- Markov property: Markovian (MAP + PH), level-dependent/nonhomogeneous QBD-type chain
+- State space: infinite, multi-dimensional
+- Solution: exact analytical stationary distribution (AQTMC) + numerical optimal design

@@ -1,0 +1,11 @@
+ROW 18 - Markovian phase-type single working vacation queue with breakdown and standby server (Baby Saroja & Suvitha, 2024)
+
+MATHEMATICAL MODEL
+Single-server queue with Poisson arrivals and THREE service types, each with Hyper-Erlang (PH) service of order n, represented with Kronecker products: (delta (x) beta, gamma (x) V) for the busy period, (delta (x) beta, gamma (x) tau V) for working vacation, and (delta (x) beta, gamma (x) zeta V) for the standby server. When the system is empty the main server takes a single working vacation (exponential duration, rate alpha) and serves at a reduced rate. The main server may break down during busy or vacation periods with rate psi; repair times are exponential with rate epsilon, and a STANDBY server instantaneously takes over (the standby server does not break down). Stability condition and steady-state probability vector are analyzed with the MATRIX-GEOMETRIC method; performance measures, cost analysis and numerical examples (image compression system) are presented.
+
+PROPERTIES
+- Linear: LINEAR matrix-geometric steady-state equations; vacation/breakdown/standby mode switching is state-dependent (nonlinear behavior).
+- Time: continuous
+- Markov property: Markovian (Poisson + Hyper-Erlang PH + exponential vacations/repairs)
+- State space: countable queue length x finite service-phase and server-status states
+- Solution: exact matrix-geometric steady state + cost analysis + numerical examples

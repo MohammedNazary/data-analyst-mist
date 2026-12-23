@@ -1,0 +1,11 @@
+ROW 34 - Pricing modern life insurance products using phase-type models for Iran (Nezhad Haghighi, 2022)
+
+MATHEMATICAL MODEL
+Life-time and asset modeling for equity-linked life insurance products (guaranteed minimum death benefit - GMDB, and high-water benefit - HWB). Lifetime is the absorption time of a Markov process J_t with PH representation (alpha, T); CANONICAL FORM 1 (CF1) is used: an acyclic, bidiagonal T with increasingly sorted diagonal elements, a unique minimal Coxian-form representation with fewer free parameters. Parameters are found by ordering eigenvalues q1 >= ... >= qp, defining exit rates d_i = 1 - q_i and tracing paths through transient states (Bobbio et al.); a time-reverse representation is also given. The underlying asset follows a JUMP-DIFFUSION process with PHASE-TYPE JUMPS; generator matrix U is obtained by a recursive algorithm (Asmussen et al. 2019). Valuation formulas are derived for HWB and GMDB, e.g. E[e^{-delta tau} f(M_tau) g(D_tau)] with integral expressions over the PH generator. Iranian and UK lifetime data are fitted with PH models (K-S test for adequacy).
+
+PROPERTIES
+- Linear: PH representations and valuation formulas are LINEAR matrix/integral algebra; canonical-form parameter fitting and jump-diffusion pricing are NONLINEAR.
+- Time: continuous
+- Markov property: Markovian (PH lifetime; jump-diffusion asset with PH jumps)
+- State space: finite lifetime phases + continuous asset process
+- Solution: analytical valuation formulas (HWB/GMDB) + PH fitting of mortality data + numerical pricing

@@ -1,0 +1,11 @@
+ROW 33 - Steady-state analysis of an ordered hunting scheduled multiserver queueing system with MAP arrivals, infinite buffer, heterogeneous servers, and PH service (D'Apice, Dudin, Dudin & Manzo, 2026)
+
+MATHEMATICAL MODEL
+An N-server queueing system with an arbitrary ORDERED HUNTING discipline, infinite buffer, heterogeneous servers, general MAP arrivals and PH service times. Because servers are distinct, classical state-reduction (re-indexing by total busy servers) is inapplicable: the exact state of each individual server (idle, busy, or its precise service phase) must be monitored, causing exponential state-space growth (curse of dimensionality). The paper constructs an EXPLICIT BLOCK-TRIDIAGONAL INFINITESIMAL GENERATOR and derives MATRIX-GEOMETRIC STATIONARY DISTRIBUTIONS, yielding exact steady-state performance, joint state dynamics, and exact customer waiting and sojourn time distributions. Analytical metrics are mapped to economic trade-offs (nonlinear hourly operational expenses vs customer delay penalties).
+
+PROPERTIES
+- Linear: the block-tridiagonal generator and matrix-geometric steady-state equations are LINEAR; heterogeneous-server state tracking and the ordered-hunting discipline introduce nonlinear state dependencies.
+- Time: continuous
+- Markov property: Markovian (MAP + PH), multi-dimensional
+- State space: countably infinite queue length x product of per-server phase states (exponential growth)
+- Solution: exact matrix-geometric steady state + waiting/sojourn distributions + numerical/economic analysis

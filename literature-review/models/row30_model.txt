@@ -1,0 +1,11 @@
+ROW 30 - A phase-type representation for the queue length distribution of a semi-Markovian queue (Van Houdt, QEST 2010)
+
+MATHEMATICAL MODEL
+A semi-Markovian queue SM[K]/PH[K]/1 with CORRELATED service and interarrival times through customer types: service times are PH (alpha_k, S_k), and consecutive service times are correlated. The overall representation uses a block-diagonal S = diag(S_1,...,S_K) (x) I_ma and P(x) = (e (x) I_ma)[alpha_1 (x) H^(1)(x) ... alpha_K (x) H^(K)(x)]. In DISCRETE TIME (S substochastic, P(x) a step function), the paper derives an ORDER m^2 PH representation (kappa, K) of the queue-length distribution: the probability of having i or more customers in the queue (given busy) equals kappa K^{i-1} e; this representation generally cannot be reduced. The derivation uses Sengupta's discrete-time age process, a GI/M/1-type Markov chain with a block-Toeplitz transition matrix P (blocks C_i, A_i, A_0). Continuous-time results use the R matrix of a Quasi-Birth-Death chain.
+
+PROPERTIES
+- Linear: the PH representation and GI/M/1-type age-process chain are LINEAR matrix methods; service/interarrival correlation is a NONLINEAR dependence structure.
+- Time: discrete AND continuous
+- Markov property: semi-Markovian (the age process restores the Markov property)
+- State space: countable queue length x finite phases (order m^2 representation)
+- Solution: exact order-m^2 PH representation of the queue-length distribution + QBD R matrix in continuous time

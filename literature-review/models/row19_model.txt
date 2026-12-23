@@ -1,0 +1,11 @@
+ROW 19 - A joint likelihood approach to the analysis of length of stay data utilising the continuous-time hidden Markov model and Coxian phase-type distribution (Mitchell, Marshall & Zenga, 2020)
+
+MATHEMATICAL MODEL
+A continuous-time hidden Markov model (CT-HMM) combined with a Coxian phase-type (PH) distribution for length-of-stay data. The Coxian PH sub-generator T has a sequential structure: subjects start in the first transient state and move sequentially through transient states to one absorbing state, with diagonals giving phase-exit rates and off-diagonals giving phase transitions. The CT-HMM has transition rate matrix A with P(t) = exp(A t) giving state-transition probabilities between observations, an initial distribution p, and an observation (emission) matrix B giving observation probabilities per hidden state. A JOINT LIKELIHOOD function is derived to simultaneously maximize the parameters of the Coxian PH distribution and the CT-HMM, instead of the restrictive separate two-step approach. Includes a simulation study and an application.
+
+PROPERTIES
+- Linear: the HMM transition/emission model is LINEAR (matrix exponentials, likelihood); joint likelihood maximization is NONLINEAR optimization.
+- Time: continuous
+- Markov property: hidden Markov model with Coxian PH emissions
+- State space: finite hidden states x finite Coxian phases
+- Solution: joint likelihood estimation + simulation study + real-data application

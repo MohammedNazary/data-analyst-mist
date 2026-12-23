@@ -1,0 +1,11 @@
+ROW 29 - Analyzing trends of hospital length of stay using phase-type distributions (Le, Kwoh, Teo & Lee)
+
+MATHEMATICAL MODEL
+Hospital length of stay modeled with COXIAN PHASE-TYPE distributions: representation (alpha, T) of order n with ordered transient states {1,...,n}; the process starts in the first state and either progresses sequentially through phases or enters the absorbing state 0. An n-phase Coxian model has 2n-1 parameters. The paper proposes a method to analyze TEMPORAL TRENDS of hospital LOS based on Coxian PH distributions, with a discrete-time Markov transition-probability representation over step dt and parameter estimation using the EM algorithm of Asmussen et al.
+
+PROPERTIES
+- Linear: the Coxian PH model and Markov transition probabilities are LINEAR matrix algebra; EM parameter fitting is NONLINEAR.
+- Time: continuous (with discrete-time transition approximation for trends)
+- Markov property: Markovian Coxian PH
+- State space: finite sequential phases + absorbing state
+- Solution: analytical Coxian PH modeling + EM fitting + temporal trend analysis

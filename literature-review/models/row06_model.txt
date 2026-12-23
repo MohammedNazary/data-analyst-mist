@@ -1,0 +1,11 @@
+ROW 6 - Analysis of a Queueing Model with MAP Arrivals and Heterogeneous Phase-Type Group Services (Chakravarthy, 2022)
+
+MATHEMATICAL MODEL
+Single-server queue with MAP arrivals of irreducible representation (D0, D1) of dimension m (delta D = 0, lambda = delta D1 e). The server offers services in batches (groups) of varying sizes from 1 to b: a service begins when b customers are waiting, or earlier when a timer expires. The group service time is modeled as the MAXIMUM of r identical PH distributions (an order statistic, which is again PH). Infinite capacity; the model is analyzed as a QBD process using Neuts' causal approach; the rate matrix R-tilde is obtained from a matrix-quadratic equation, and the waiting-time distribution is derived.
+
+PROPERTIES
+- Linear: LINEAR QBD/matrix-analytic equations; the max-order-statistic service time is a NONLINEAR operation on distributions.
+- Time: continuous
+- Markov property: Markovian (QBD process)
+- State space: countably infinite queue length x finite phases
+- Solution: exact matrix-analytic results + illustrative numerical examples

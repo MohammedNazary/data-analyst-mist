@@ -1,0 +1,11 @@
+ROW 25 - On the design of a finite-capacity queue with phase-type service times and hysteretic control (Neuts & Rao, 1992)
+
+MATHEMATICAL MODEL
+An M/G/1-type queue with POISSON arrivals and a finite waiting room of size k (arrivals finding the system full are lost). Normal service times are PH with m phases and representation (beta, S). A TWO-LEVEL HYSTERETIC CONTROL switches the service distribution: when the number in the system exceeds u, service changes to PH (beta1, S1) (higher rate); it returns to normal when the number drops to l (0 < l < u). The state space is {0,1,...,u,(l+1)',...,(k+1)'} with a block-structured infinitesimal generator Q (blocks A_oo = -lambda, A_01 = lambda I, A_ii = S - lambda I or S1 - lambda I depending on the region). Equilibrium probabilities z satisfy z Q = 0; algorithms compute the equilibrium probability vector and enable an efficient interactive search for optimal u, l and k, with extensive numerical results.
+
+PROPERTIES
+- Linear: LINEAR CTMC equilibrium equations (z Q = 0) with block structure; the hysteretic switching between two service regimes is a nonlinear (threshold/hysteresis) control.
+- Time: continuous
+- Markov property: Markovian (Poisson + PH service with two regimes)
+- State space: finite (capacity k) x finite phases, with duplicated state sets for the two regimes
+- Solution: exact algorithmic equilibrium computation + numerical optimization of control parameters

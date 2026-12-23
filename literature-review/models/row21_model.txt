@@ -1,0 +1,11 @@
+ROW 21 - Modeling of subway stations circulation facilities as state-dependent queuing network based on phase-type distribution (Khattak & Yangsheng)
+
+MATHEMATICAL MODEL
+Subway station circulation facilities modeled as a STATE-DEPENDENT QUEUING NETWORK with N nodes (facilities) and topologies of merging, splitting and series. Routing between facilities is given by probabilities p_ij. Each facility i is a state-dependent queuing system with a state-dependent service-time random variable and a capacity. The external arrival process of alighting passengers is derived from peak-hour train data: peak-15-minute flow rate, peak-hour factor, mean headway and scv of headway (Eqs. 4-5) give the arrival rate and its variability. The paper proposes a DISCRETE-EVENT SIMULATION (DES) method using PHASE-TYPE distributions to fit arrival/service processes and analyze facility performance, and compares it with existing analytical methods (which underestimate performance measures).
+
+PROPERTIES
+- Linear: the queuing-network/DES model is a STOCHASTIC simulation model (no closed-form linear solution); PH fitting is nonlinear parameter estimation.
+- Time: continuous
+- Markov property: state-dependent (non-Markovian in general; PH approximation used)
+- State space: network of facility queues with capacities
+- Solution: discrete-event simulation + comparative evaluation vs analytical methods

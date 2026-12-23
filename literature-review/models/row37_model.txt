@@ -1,0 +1,11 @@
+ROW 37 - Modelling jumps in mortality and assets: A phase-type approach with mixed fractional Brownian motion (Rostami & Hassan Zaheh) [year from PDF metadata: 2025]
+
+MATHEMATICAL MODEL
+Simultaneous jumps in mortality rates and asset values. Mortality is modeled with a PHASE-TYPE distribution: Markov process J on states {1,...,n+1} with n+1 absorbing, generator Q = [[T, t],[0, 0]], alpha 1 = 1, T 1 + t = 0; distribution F(xi) = 1 - alpha exp(T xi) 1 and density f(xi) = alpha exp(T xi) t. Two mortality forecasting models are compared: the PH model and the classical LEE-CARTER model, trained on USA general population mortality rates 1950-2020 with 2021 as the test period. Asset modeling uses MIXED FRACTIONAL BROWNIAN MOTION. Real data are used for the mortality component and SIMULATED data for the asset component; statistics are based on 10,000 simulations of kappa_t, and the numerical analysis prices a GMDB (guaranteed minimum death benefit) product with numerical evaluation of the resulting formulas.
+
+PROPERTIES
+- Linear: the PH mortality model is LINEAR matrix algebra; mixed fractional Brownian motion is a NONLINEAR/non-Markovian asset model (long-range dependence), and Lee-Carter fitting/simulation are nonlinear.
+- Time: continuous
+- Markov property: Markovian PH mortality; mixed fractional Brownian motion is NON-Markovian
+- State space: finite mortality phases + continuous asset process
+- Solution: PH vs Lee-Carter comparison + Monte Carlo simulation (10,000 runs) + numerical GMDB pricing

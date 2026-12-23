@@ -1,0 +1,11 @@
+ROW 9 - Stochastic three-stage hiring model as a tandem queueing process with bulk arrivals and Erlang phase-type selection (Montazer Haghighi & Mishev, 2013)
+
+MATHEMATICAL MODEL
+A hiring process modeled as a three-stage tandem queueing network. Stage 1 (FS, 'A-Box'): applications arrive in batches according to a compound Poisson process (batch size X with mean alpha, arrival rate lambda); batches are processed in bulks of k..K applications under Neuts' general bulk processing (GBP) rule with exponentially distributed processing time (rate nu), giving an MX/M(k,K)/1 queue. Stage 2 (SS, 'I-Box'): interviews conducted according to an ERLANG PHASE-TYPE distribution. Stage 3 (TS, 'H-Box'): final hiring. The network is analyzed by PARAMETRIC DECOMPOSITION: probability generating functions of the number of applications in the first two stages are derived, with explicit distributions for special cases, plus numerical examples.
+
+PROPERTIES
+- Linear: the PGF/decomposition analysis is LINEAR algebra on generating functions; bulk processing and Erlang stages are linear Markov models.
+- Time: continuous
+- Markov property: Markovian stages (compound Poisson + exponential; Erlang PH)
+- State space: countable queue lengths per stage
+- Solution: analytical via decomposition and generating functions (explicit for special cases) + numerical examples

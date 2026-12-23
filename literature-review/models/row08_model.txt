@@ -1,0 +1,11 @@
+ROW 8 - Approximate Analysis of Queues in Series with Phase-Type Service Times and Blocking (Altiok, 1989) [scanned PDF, read via OCR]
+
+MATHEMATICAL MODEL
+Tandem system of M single-server queues in series with finite capacities and blocking; Poisson external arrivals at the first queue; service times are PH (q_i, S_i). An APPROXIMATE DECOMPOSITION METHOD splits the tandem into individual queues, each approximated by an M/PH/1/N queue with a revised arrival rate and an effective PH service time U: U = Y with probability 1-pi, U = Y + V with probability pi, where V is the blocking delay (also PH). Each isolated queue is analyzed with Neuts' matrix-geometric formulas (P(n) = P(0) q-tilde R^n e, R = lambda (lambda I - lambda q q-tilde - S-tilde)^-1). The decomposition is iterated to converge the throughput; the blocked time V is approximated by a two-stage Coxian or generalized Erlang distribution matching the first two or three moments (to avoid phase explosion). Three cases: first queue infinite capacity, finite capacity, first server always busy. Results are validated against simulation.
+
+PROPERTIES
+- Linear: each isolated queue uses LINEAR matrix-analytic equations; the iterative coupling and blocking mechanisms are state-dependent/NONLINEAR.
+- Time: continuous
+- Markov property: Markovian per-queue approximation; the overall tandem with blocking is not exactly Markovian (hence approximation)
+- State space: finite per queue (capacity N); overall countable
+- Solution: APPROXIMATE iterative decomposition + matrix-geometric per queue; simulation used for validation

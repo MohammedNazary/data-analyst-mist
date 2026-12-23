@@ -1,0 +1,11 @@
+ROW 4 - Markov Aging Process and Phase-Type Law of Mortality (Lin & Liu, 2007)
+
+MATHEMATICAL MODEL
+A Markov aging process: a finite-state continuous-time Markov chain whose structured transition rate matrix (Eq. 3.1) encodes physiological aging, optionally preceded by a developmental period with k added states (k ~ 4 sufficient). The time of death follows a PHASE-TYPE distribution with representation (alpha, T); the survival function is S(x) = alpha exp(T x) e (matrix exponential), and density/moments have closed form. Parameters are estimated by the Nelder-Mead simplex algorithm minimizing weighted squared errors (Matlab); n ~ 200 phases gives the best fit to Swedish cohort mortality data; goodness-of-fit analysis included.
+
+PROPERTIES
+- Linear: The Markov model is LINEAR (Kolmogorov forward equations, matrix exponentials). Parameter estimation is NONLINEAR (weighted least squares via Nelder-Mead).
+- Time: continuous
+- Markov property: Markovian aging process
+- State space: finite (n phases, n ~ 200)
+- Solution: closed-form analytical expressions + numerical parameter fitting

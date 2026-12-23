@@ -1,0 +1,11 @@
+ROW 12 - An empirical study of queueing approximations based on phase-type distributions (Johnson, 1993)
+
+MATHEMATICAL MODEL
+A G/G/1 queue whose interarrival-time and service-time distributions are approximated by PHASE-TYPE distributions. The analytical solution of the G/G/1 queue given by Ramaswami and Latouche is used to evaluate the PH approximations. Two- and three-MOMENT-MATCHING approximations are compared, and in some cases approximations that also consider distribution SHAPE. Each approximating distribution is evaluated by the quality of the resulting steady-state measures of the congestion seen by an arriving customer; the traffic intensity and the variability of the non-approximated distribution strongly affect accuracy. Rules for selecting approximating distributions are suggested.
+
+PROPERTIES
+- Linear: the underlying G/G/1 solution and PH representation are LINEAR matrix/analytic methods; moment matching is a nonlinear fitting of distribution parameters.
+- Time: continuous
+- Markov property: the PH approximations make the model Markovian (phase representation); the original G/G/1 is non-Markovian
+- State space: countable queue length x finite phases
+- Solution: analytical evaluation of approximations (Ramaswami-Latouche G/G/1 solution) + empirical comparison

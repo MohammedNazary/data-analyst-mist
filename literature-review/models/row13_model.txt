@@ -1,0 +1,11 @@
+ROW 13 - A note on characterizing service interruptions with phase-type distribution (Krishnamoorthy, Pramod & Chakravarthy, 2013)
+
+MATHEMATICAL MODEL
+An interrupted service scheme: service times are PH; interruptions occur according to a POISSON process. An interrupted service is either resumed from where it left off or repeated from the beginning, based on a threshold clock set at the interruption epoch. A service can have at most a fixed number of interruptions; a super-clock is set at the first interruption and frozen whenever the service resumes. Assuming all interruptions, threshold and super-clocks, and the service time are independent PH random variables, the EFFECTIVE SERVICE TIME is shown to be a PHASE-TYPE distribution (constructive PH representation using generator algebra/Kronecker sums). This allows using known M/PH/c results for queues with interrupted services. Illustrative numerical examples are presented.
+
+PROPERTIES
+- Linear: the constructive PH representation is LINEAR generator algebra (Kronecker sums/products); the resume/repeat switching logic is state-dependent (nonlinear behavior).
+- Time: continuous
+- Markov property: Markovian (all components PH)
+- State space: finite phases for the service/interruption clocks
+- Solution: exact analytical PH representation of effective service time + numerical examples
