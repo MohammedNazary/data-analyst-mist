@@ -1,0 +1,11 @@
+ROW 11 - Modeling positive systems using phase-type distributions (Rodriguez Esparza & Larios) [Spanish/English]
+
+MATHEMATICAL MODEL
+Positive linear systems and phase-type (PH) distributions. A continuous-time positive system with realization (A, B, C) is transformed into a CPH representation: with U = diag(nu_1,...,nu_n)/nu_{n+1}, the transformed quantities are alpha-tilde = C U, T-tilde = U^-1 A U, t-tilde = U^-1 B = -T-tilde 1, so that the absorption time tau ~ CPH(alpha-tilde, T-tilde). Discrete-time positive systems are similarly transformed into DPH representations (theorem with M = diag(z), z = (I - A)^-1 B). PH distributions are defined through the absorbing CTMC generator Lambda = [[T, t],[0, 0]]. Applications include student trajectory dynamics and supply chain management; PH fitting uses the matrixdist R package (MLE, Bayesian inference, EM algorithm) with random sampling/simulation.
+
+PROPERTIES
+- Linear: the underlying positive systems are LINEAR state-space systems (x' = A x + B u); the PH transformation is a LINEAR change of coordinates (similarity transform by U).
+- Time: continuous AND discrete
+- Markov property: Markovian absorption representation
+- State space: finite-dimensional linear systems / finite phases
+- Solution: analytical transformation + numerical fitting (MLE/Bayesian/EM) and simulation; case studies

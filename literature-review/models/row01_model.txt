@@ -1,0 +1,11 @@
+ROW 1 - Investigation of the Fork-Join System with MAP Arrivals and PH Service Time Distribution Using ML Methods (Vishnevsky et al., 2024)
+
+MATHEMATICAL MODEL
+Fork-join queueing system with K >= 2 parallel servers. Customers arrive according to a Markovian Arrival Process (MAP): underlying Markov chain nu_t on states {0,...,W} with matrices D0 (transitions without arrivals) and D1 (transitions with arrivals); D(1) = D0 + D1 is the infinitesimal generator; arrival rate lambda = theta D1 e, where theta D(1) = 0, theta e = 1. Each customer splits into K tasks, one per server, each server with a buffer; service time at server k follows a PH distribution with irreducible representation (beta_k, S_k). The system operation is described by a continuous-time Markov chain xi_t with a block-tridiagonal infinitesimal generator Q. An analytical solution (stationary distribution, loss probability, mean queue length, response-time distribution) is derived for K = 2. For general K, performance is studied with Monte Carlo simulation combined with machine learning (decision trees, gradient boosting, neural-network regression on sojourn time).
+
+PROPERTIES
+- Linear: Partially. The K=2 analytical model is a LINEAR CTMC/master-equation system (theta D(1)=0, pi Q = 0). The fork-join 'join' (customer leaves at the MAX of task completion times) is a nonlinear order statistic, and the ML stage is nonlinear.
+- Time: continuous
+- Markov property: Markovian (MAP arrivals + PH service => CTMC)
+- State space: countably infinite queue lengths x finite phase states (multi-dimensional)
+- Solution: exact analytical for K=2; approximate (simulation + ML) for general K

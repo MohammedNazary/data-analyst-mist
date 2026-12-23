@@ -1,0 +1,11 @@
+ROW 3 - Two-commodity queueing-inventory system with phase-type distribution of service times (Ozkar)
+
+MATHEMATICAL MODEL
+Two customer types (Type 1 has non-preemptive priority over Type 2), Poisson demands with different rates; service times follow a PH distribution with representation (beta, T) of order n and service rate mu = [beta (-T)^-1 e]^-1. Type 1 has a finite waiting room, Type 2 an infinite one. Each commodity i has an order-up-to inventory policy (s_i, S_i) and an exponentially distributed lead time with parameter eta_i; an immediate-purchase decision is made when inventory is zero. The system is modeled as a CONTINUOUS-TIME MARKOV CHAIN of GI/M/1 type with a block-tridiagonal infinitesimal generator Q over states (N2, N1, I2, I1, J, K) = queue lengths, inventory levels and phases. Steady-state analysis uses the MATRIX-GEOMETRIC method (matrix R computed by logarithmic reduction or successive substitution).
+
+PROPERTIES
+- Linear: LINEAR CTMC steady-state equations (matrix-geometric); the inventory policy is threshold-based switching but the model equations remain linear.
+- Time: continuous
+- Markov property: Markovian
+- State space: countably infinite, multi-dimensional (queue lengths + inventory levels + service phases)
+- Solution: exact matrix-geometric steady state; numerical examples and parameter optimization/sensitivity

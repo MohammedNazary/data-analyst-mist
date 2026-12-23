@@ -1,0 +1,11 @@
+ROW 27 - Machining economics with phase-type distributed tool lives and periodic maintenance control (Iakovou, Ip & Koulamas, 1996)
+
+MATHEMATICAL MODEL
+A tool-wear process modeled as a CONTINUOUS-TIME MARKOV CHAIN on state space S = {0,1,...,N}: state 0 = new tool, states 1..N-1 = increasingly deteriorating tool states, state N = absorbing malfunction (tool can no longer produce within tolerances). Between inspection points the tool state evolves as a CTMC with exponentially distributed sojourn times (rate lambda, independent of state) - valid when tool life ends through multiple injuries rather than a single injury. The mean time to malfunction depends on cutting speed through the TAYLOR TOOL-LIFE equation. Under appropriate assumptions the generator matrix has a SEPARABILITY property that facilitates computing the input for a LINEAR PROGRAM for machining economics. On-line tool-wear information is used to DYNAMICALLY update the optimal cutting speed and tool replacement policy.
+
+PROPERTIES
+- Linear: the tool-wear CTMC is a LINEAR Markov model and the machining-economics optimization is a LINEAR PROGRAM; the Taylor tool-life relation is NONLINEAR in cutting speed.
+- Time: continuous
+- Markov property: Markovian tool-wear CTMC
+- State space: finite tool-wear states {0,...,N}
+- Solution: CTMC + linear program + dynamic policy updates from on-line wear data; numerical example

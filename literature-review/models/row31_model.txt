@@ -1,0 +1,11 @@
+ROW 31 - Detailed state probability distribution of infinite servers queues with phase-type distributed service times (Mura, 2015)
+
+MATHEMATICAL MODEL
+Queuing networks where each service center has an INFINITE number of servers (no waiting; pure delay systems - transportation, telecommunications links, approximation of multi-server systems, computational biology/mass-action). A single infinite-server queue is fed by a MAP of intensity lambda with iid PH service times. The PH distribution is defined by an absorbing Markov process with n+1 states (s0 absorbing); its generator Q partitions into an n x n sub-generator S and absorption vector v = -S e. The service distribution is characterized by (S, alpha), where alpha e need not equal 1 (possible zero-time service); expected service time = -alpha S^-1 e, and Little's law relates it to the number in system. The paper derives ANALYTICAL transient and steady-state probability distributions of customers at the various service phases using a DECOMPOSITION approach; Petri net modeling is also discussed.
+
+PROPERTIES
+- Linear: LINEAR Markov/PH and Little's-law relations; the infinite-server assumption makes the model linear in the number of customers (no queueing interaction).
+- Time: continuous
+- Markov property: Markovian (MAP + PH)
+- State space: countable number in system x finite phases
+- Solution: analytical transient & steady-state phase distributions via decomposition (+ Petri nets)

@@ -1,0 +1,11 @@
+ROW 26 - Using phase-type models to monitor and predict process target compliance (McClean et al.)
+
+MATHEMATICAL MODEL
+Phase-type models of business processes mined from event logs. A process is represented by a PH model with generator (beta, S) (equivalently (alpha, T)); the probability of COMPLIANCE with a completion target by time y, given the process already ran for time d, is F_{X|X>d}(y; beta, S) = 1 - beta' exp(S (y - d)) 1 for y >= d. The INVERSE problem - finding the target time y for a desired service level F (e.g., 95% of jobs completed within y) - cannot be solved explicitly and is addressed with a NUMERICAL NEWTON-RAPHSON iteration y_{n+1} = y_n - F(y_n)/F'(y_n), with F'(y) = alpha' exp(T y) T 1. Model parameters are estimated from event-log data (process mining); a healthcare process (patient pathways through health and community phases) illustrates the approach. Predictions can be ab initio or conditioned on elapsed time / reached states.
+
+PROPERTIES
+- Linear: the PH compliance formula is LINEAR matrix algebra (matrix exponential); the inverse target problem uses NONLINEAR numerical root finding (Newton-Raphson), and parameter estimation from event logs is nonlinear.
+- Time: continuous
+- Markov property: Markovian PH process model
+- State space: finite phases of the process model
+- Solution: analytical compliance probabilities + numerical inverse problem + process-mining parameter estimation

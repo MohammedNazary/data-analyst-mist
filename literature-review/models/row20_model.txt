@@ -1,0 +1,11 @@
+ROW 20 - Discrete conditional phase-type model utilising a multiclass support vector machine for the prediction of retinopathy of prematurity (Rollins, Marshall et al.)
+
+MATHEMATICAL MODEL
+A Discrete Conditional Phase-type (DC-Ph) model with TWO components: (1) a CONDITIONAL component measuring inter-relationships between covariates - here implemented as a MULTICLASS SUPPORT VECTOR MACHINE (SVM) that classifies multiple outcomes to identify an infant's risk of developing retinopathy of prematurity (ROP), with a new CLASS DECOMPOSITION technique to handle multiclass imbalance; (2) a SURVIVAL component modeling the length of stay in the neonatal ward with a COXIAN PHASE-TYPE distribution of 5, 8 or 9 phases, conditioned on the SVM classification. The DC-Ph model extends conditional PH models by replacing the conditional component with the SVM classifier.
+
+PROPERTIES
+- Linear: the SVM classifier is NONLINEAR (kernel-based classification); the Coxian PH survival component is LINEAR matrix algebra.
+- Time: continuous survival times; discrete class labels
+- Markov property: Markovian Coxian PH survival component; SVM classifier is non-Markovian
+- State space: finite Coxian phases + outcome class labels
+- Solution: SVM classification + class decomposition + Coxian PH survival modeling (5/8/9 phases)

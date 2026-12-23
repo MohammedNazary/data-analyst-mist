@@ -1,0 +1,6 @@
+ROW 14 - A survey on the queueing inventory systems with phase-type service distributions (Choi & Yoon) === NO ORIGINAL MATHEMATICAL MODEL ===
+
+This paper is a LITERATURE SURVEY / CLASSIFICATION FRAMEWORK. It reviews queueing-inventory systems (QIS) with phase-type service distributions and classifies them by queueing features (vacation, service discipline, customer behavior) and inventory features (review policy, replenishment policy, stock-out assumption). It contains NO original mathematical model, equations, or solution method of its own - only a classification of models from the literature and references. It should be reported as a paper that completely lacks a mathematical model.
+
+PROPERTIES
+- Model: none (literature review / classification only)

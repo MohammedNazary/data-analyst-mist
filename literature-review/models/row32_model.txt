@@ -1,0 +1,11 @@
+ROW 32 - Application of phase-type distributions in operating theatre rooms in hospital (Varmazyar, Akhavan-Tabatabaei & Salmasi) [read via OCR]
+
+MATHEMATICAL MODEL
+Phase-type distributions for operating theatre room (OTR) scheduling. A PH distribution is defined by an absorbing CTMC on states {1,...,n,n+1} (n+1 absorbing) with generator Q = [[T, t],[0, 0]], T 1 + t = 0, initial vector pi, and density f(x) = pi e^{T x} t. A patient-flow model routes patients through hospital units; units 1, 3, 4, 5 have exponentially distributed lengths of stay (lambda = 0.2, 0.1, 0.5, 0.4) with routing probabilities P1 = P2 = 0.5. The surgery duration (Unit 2), originally lognormal, is approximated by a HYPER-ERLANG distribution using the EXPECTATION-MAXIMIZATION (EM) algorithm. The TOTAL time a patient spends in the OTR is the CONVOLUTION of all unit PH distributions, which is again PH: PH(pi_C, T_C) with an explicit 9x9 generator example.
+
+PROPERTIES
+- Linear: the PH model and convolution are LINEAR matrix algebra (matrix exponentials, closure under convolution); EM fitting is NONLINEAR estimation.
+- Time: continuous
+- Markov property: Markovian (PH absorption in finite CTMC)
+- State space: finite phases per unit; convolution yields a larger finite phase space
+- Solution: EM-based PH fitting + exact analytical convolution of PH distributions

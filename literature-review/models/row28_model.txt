@@ -1,0 +1,11 @@
+ROW 28 - Coxian phase-type regression models for understanding the relationship between patient attributes, overcrowding, and length of stay in hospital emergency departments (Boyle, Marshall & Mackay)
+
+MATHEMATICAL MODEL
+A Coxian PH model for emergency-department length of stay: the process always begins in phase 1; in a small interval dt, prob{i -> i+1} = lambda_i dt + o(dt) and prob{i -> absorbing} = mu_i dt + o(dt). The density is f(t) = p exp(Q t) q with a bidiagonal generator Q (diagonal -(lambda_i + mu_i), superdiagonal lambda_i, last row -mu_k), initial vector p = (1,0,...,0) and q = -Q e = (mu_1,...,mu_k)'. Absorption probabilities pi_i per phase are computed recursively. COXIAN PH REGRESSION simultaneously evaluates the effect of patient attributes, system factors and overcrowding on LOS; patients are clustered by LoS with a visualization diagram; parameters are estimated with the Nelder-Mead algorithm.
+
+PROPERTIES
+- Linear: the PH density/survival formulas are LINEAR matrix algebra; covariate regression and LoS clustering are NONLINEAR statistical methods; Nelder-Mead estimation is nonlinear.
+- Time: continuous
+- Markov property: Markovian Coxian PH (sequential phases + absorbing state)
+- State space: finite sequential phases + absorbing state
+- Solution: analytical PH formulas + Coxian regression/clustering + Nelder-Mead estimation

@@ -1,0 +1,11 @@
+ROW 2 - Operating room scheduling problem under uncertainty: Application of continuous phase-type distributions (Varmazyar et al.)
+
+MATHEMATICAL MODEL
+Stage durations (SASO, surgery, PACU) are modeled with Continuous Phase-Type (CPH) distributions: Z ~ PHC(p, T) with infinitesimal generator Q = [[T, t],[0, 0]], T an n x n sub-generator, T 1 + t = 0. The patient completion (OTR) time is the SUM of stage times, T_S = t_SASO + t_Surgery + t_PACU, computed analytically by CONVOLUTION of CPH distributions (closure property: convolution of CPH variables is CPH). Stage distributions are fitted with the EMHE (Hyper-Erlang method-of-moments) algorithm and benchmarked against normal and lognormal models (lognormal sum approximated by Monte Carlo simulation). Scheduling is a sequence-dependent optimization with the CPH distribution as a CHANCE CONSTRAINT, solved with constructive heuristics and metaheuristics (simulated annealing, tabu search).
+
+PROPERTIES
+- Linear: The probability model is LINEAR matrix algebra (matrix exponentials, convolution). The scheduling optimization is NONLINEAR/combinatorial (chance-constrained sequencing).
+- Time: continuous (durations); discrete sequencing decisions
+- Markov property: Markovian (PH = absorption time of a finite CTMC)
+- State space: finite phase states for the distributions; combinatorial schedule space
+- Solution: exact analytical convolution for CPH/normal; Monte Carlo for lognormal; heuristic/metaheuristic schedules

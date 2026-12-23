@@ -1,0 +1,11 @@
+ROW 7 - Robust scheduling in a two-machine re-entrant flow shop to minimise the value-at-risk of the makespan (Liu & Urgo)
+
+MATHEMATICAL MODEL
+Two-machine re-entrant stochastic flow shop: jobs are processed in two stations in sequence and then re-enter the system (rework). Processing times p_{ij,is} are independent random variables following general PHASE-TYPE distributions. The makespan C_max(x) is a random variable depending on the schedule x; the objective is to minimize the VALUE-AT-RISK of the makespan: zeta_alpha(x) = min{ zeta | F_{Cmax}(x, zeta) >= 1 - alpha }. A Markovian Activity Network (MAN) model is used to estimate the makespan distribution. The scheduling problem is solved with a BRANCH-AND-BOUND algorithm (exact for small instances; lower bounds from the regularity of Cmax) and with HEURISTIC algorithms for medium/large instances.
+
+PROPERTIES
+- Linear: The scheduling optimization is NONLINEAR/combinatorial (VaR objective over sequencing decisions); the PH/MAN probability model uses LINEAR matrix algebra.
+- Time: continuous stochastic processing times; discrete scheduling decisions
+- Markov property: Markov activity network with PH durations
+- State space: combinatorial schedule space; finite PH phases
+- Solution: exact branch-and-bound (small instances); heuristics (medium/large); numerical experiments

@@ -1,0 +1,11 @@
+ROW 15 - A Kronecker algebra formulation for Markov activity networks with phase-type distributions (Angius, Horvath & Urgo, 2021)
+
+MATHEMATICAL MODEL
+A stochastic PERT / Markov Activity Network (MAN): an activity network with vertices and arcs; activities have random durations modeled as continuous random variables (PH distributions embedded into the network). The network dynamics are described by a DISCRETE-STATE STOCHASTIC PROCESS whose state is a vector s = (s1,...,sK) of activity statuses (not started / in progress / completed, depending on predecessor completion). The time to absorption of the underlying Markov chain equals the MAKESPAN of the PERT network. The paper gives an ANALYTICAL representation of the infinitesimal generator of this Markov chain in terms of KRONECKER algebra, enabling modular calculation of the absorption-time (makespan) distribution without explicitly enumerating the state space. PH approximations are used for generally distributed activity durations; Monte Carlo simulation is used as a reference/benchmark.
+
+PROPERTIES
+- Linear: the generator is built with LINEAR Kronecker algebra; activity completion logic (AND/OR predecessor joining) is a nonlinear state-transition structure.
+- Time: continuous durations; discrete-state process
+- Markov property: Markovian (PH durations embedded in the MAN)
+- State space: finite but large activity-status vectors (state-space explosion avoided via Kronecker form)
+- Solution: analytical generator formulation + absorption-time computation; Monte Carlo benchmark

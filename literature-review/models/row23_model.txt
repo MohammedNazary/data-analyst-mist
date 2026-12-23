@@ -1,0 +1,11 @@
+ROW 23 - Modeling the length-of-stay of patients with geriatric diseases or alcohol use disorder using phase-type distributions with covariates (Gu, Fan & Liao, 2021)
+
+MATHEMATICAL MODEL
+Length of stay (LOS) modeled with PHASE-TYPE DISTRIBUTIONS WITH COVARIATES. The PH model is a CTMC with absorbing state 0 and transient states 1..m; sojourn in transient state i is exponential with rate k_i; the infinitesimal generator has block form Q = [[0, 0],[q, T]] with q the transient-to-absorbing rates and T the transient transition-rate matrix. The absorption time Y (LOS) has distribution and density expressed through the initial state distribution p and matrix T. Coxian PH representations with covariates are used to relate patient attributes to LOS; model parameters are fitted with (extended) EM algorithms (Asmussen et al.); top predictors of LOS are identified.
+
+PROPERTIES
+- Linear: the CTMC/PH model is LINEAR (generator/matrix-exponential formulas); EM fitting and covariate effects are NONLINEAR estimation.
+- Time: continuous
+- Markov property: Markovian (PH absorption), with covariate-dependent parameters
+- State space: finite transient phases
+- Solution: analytical PH distribution/density + EM fitting + predictor analysis

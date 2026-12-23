@@ -1,0 +1,11 @@
+ROW 22 - Ruin problems for risk processes with dependent phase-type claims (Peralta & Simon, 2023)
+
+MATHEMATICAL MODEL
+A continuous-time risk (surplus) process whose claim sizes are random VECTORS from a family of MULTIVARIATE phase-type distributions: components are neither independent nor identically distributed, with dependence incorporated explicitly; joint density and correlation matrix have simple explicit expressions. PH is defined through an absorbing CTMC with p transient states and one absorbing state, generator Lambda = [[0,0],[a,A]] with A the p x p transient transition-rate matrix and a = -A 1; Y ~ PH(alpha, A) is the time to absorption. The risk process is analyzed through an embedded MARKOV-MODULATED FLUID FLOW: an explicit formula is derived for a transform of the ruin time T, the severity at ruin -R(T) and the number of claims until ruin N(T), in terms of first-passage matrices of the embedded fluid flow; a recursive procedure computes the transform numerically. Bounds for the ultimate ruin probability and numerical illustrations are provided.
+
+PROPERTIES
+- Linear: the embedded fluid/Markov-modulated model uses LINEAR first-passage matrix recursions; the multivariate PH dependence structure and ruin transform are nonlinear functionals.
+- Time: continuous
+- Markov property: Markov-modulated fluid embedding (Markovian embedding of a non-Markovian risk process)
+- State space: finite transient phases + fluid (continuous) surplus level
+- Solution: exact transform via first-passage matrices + recursive numerical computation + ruin-probability bounds

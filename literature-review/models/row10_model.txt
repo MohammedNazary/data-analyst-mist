@@ -1,0 +1,11 @@
+ROW 10 - Analysis of a Crowdsourcing Markovian Queue with Phase-Type and Imperfect Service, Working Vacations, Breakdown, and Repair (Arulmozhi et al., 2025)
+
+MATHEMATICAL MODEL
+Crowdsourcing queue with two customer types T1/T2, PH and imperfect service, working vacations, breakdowns and repairs. During a working vacation the server serves only T1 customers at a reduced rate, with PH service representation (alpha1, theta1 U1) of order n1; a vacation ends prematurely on a T1 arrival. Breakdowns are followed by PH repair times (gamma, S) of order l with repair rate tau = [gamma (-S)^-1 e]^-1. The system state is (N1(t), N2(t), J(t)): customer counts plus a server-status variable J(t) (inactive vacation, busy vacation, reservice, idle normal, busy normal, ...). The QBD generator is given in matrix form; steady-state is analyzed with MATRIX-ANALYTIC methods, a probability generating function for the queue length at a random time is derived, and numerical + cost evaluation is performed.
+
+PROPERTIES
+- Linear: LINEAR QBD/matrix-analytic steady-state equations; vacation/breakdown mode switching is state-dependent (nonlinear behavior).
+- Time: continuous
+- Markov property: Markovian (QBD with PH modes)
+- State space: countable customer counts x finite server-status/phase states
+- Solution: exact matrix-analytic steady state + PGF + numerical and cost analysis
